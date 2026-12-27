@@ -1,3 +1,7 @@
+## 0.10.7
+
+* Include native exception name and reason in iOS/macOS method call errors (@IsmailAshour).
+
 ## 0.10.6
 
 * Support AGP 9.
