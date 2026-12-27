@@ -185,7 +185,7 @@
         }
     } @catch (NSException *exception) {
         //NSLog(@"%@", [exception callStackSymbols]);
-        FlutterError *flutterError = [FlutterError errorWithCode:@"error" message:@"Error in handleMethodCall" details:nil];
+        FlutterError *flutterError = [FlutterError errorWithCode:@"error" message:@"Error in handleMethodCall" details:@{@"name": exception.name, @"reason": exception.reason ?: @""}];
         result(flutterError);
     }
 }
